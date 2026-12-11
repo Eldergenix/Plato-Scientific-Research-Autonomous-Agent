@@ -7,6 +7,13 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+### Added
+
+- Floo deployment guide (`dashboard/FLOO.md`) for the single-container
+  dashboard image, covering agent-driven setup over Floo's MCP server,
+  managed Postgres for the publication feed, environment variables, and
+  Clerk auth, modeled on the Railway guide.
+
 ### Planned
 
 - Real-time markdown editing with collaborative cursors in the stage detail

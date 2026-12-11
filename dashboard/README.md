@@ -21,7 +21,7 @@ Two first-class deployment shapes share one codebase:
 
 In demo mode, code-executing stages (`results`, `cmbagent`, paper generation with citations) are locked, the session enforces a hard $-budget cap, and projects are auto-cleaned after 30 min idle. See `backend/src/plato_dashboard/api/capabilities.py`.
 
-**Hosted demo:** [plato-production-9fea.up.railway.app](https://plato-production-9fea.up.railway.app). See [`RAILWAY.md`](RAILWAY.md) for deploying the public-demo image to Railway. The repo's [`railway.json`](../railway.json) already points Railway at `dashboard/spaces/Dockerfile`; the only thing you need to add is a provider API key.
+**Hosted demo:** [plato-production-9fea.up.railway.app](https://plato-production-9fea.up.railway.app). See [`RAILWAY.md`](RAILWAY.md) for deploying the public-demo image to Railway. The repo's [`railway.json`](../railway.json) already points Railway at `dashboard/spaces/Dockerfile`; the only thing you need to add is a provider API key. See [`FLOO.md`](FLOO.md) for deploying the same image to Floo, with managed Postgres for the publication feed.
 
 ## Screenshots
 
